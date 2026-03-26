@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./output.css" rel="stylesheet">
+</head>
+<body>
+  <header class="flex relative flex-row justify-center top-5">
+    <div class="absolute left-[10%]">
+        LOGO
+    </div>
+    <div class="flex flex-col gap-10 items-center">
+        <button onclick="onToggleList(this)" id="closed">-menu button-</button>
+        <ul id="menu_list" class="hidden flex-col gap-3">
+            <li>Objekt-Eins</li>
+            <li>Objekt-Zwei</li>
+            <li>Objekt-Drei</li>
+        </ul>
+    </div>
+  </header>
+  <script>
+    const menu_list = document.getElementById("menu_list");
+
+    function onToggleList(b){
+        if (b.id == "closed") {
+            b.id = "opened"
+            menu_list.classList.replace("hidden", "flex")
+        } else {
+            b.id = "closed"
+            menu_list.classList.replace("flex", "hidden")
+        }
+    }
+  </script>
+  <section>
+
+  </section>
+</body>
+</html>
